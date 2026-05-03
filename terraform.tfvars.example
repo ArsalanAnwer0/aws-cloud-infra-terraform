@@ -1,0 +1,3 @@
+aws_region   = "us-west-1"
+project_name = "cloud-infra"
+db_password  = "your-secure-password-here"
